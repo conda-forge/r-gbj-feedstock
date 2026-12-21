@@ -3,7 +3,7 @@
 
 package:
   name: r-gbj
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7a39c08ea1f2646e1aa351caa813debcb5fa8aad6819fc90c0d29197cafe246e
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
